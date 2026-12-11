@@ -1,0 +1,378 @@
+.header svg{
+    width: 3rem;
+    height: 3rem;
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    width: 50%;
+    margin: 0 auto;
+}
+.header button{
+    background: none;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+.header .right:hover{
+    transform-origin:left;
+    transform: scale(1.2);
+
+}
+.header .left:hover{
+    transform-origin:right;
+    transform: scale(1.2);
+
+}
+
+.cont{
+    margin-top: 1.5rem;
+}
+.header1{
+    justify-content: center;
+}
+
+
+.cont .farmb{
+    width: 95%;
+    height: 70vh;
+    margin: 1.5rem auto;
+    margin-bottom: 0.3rem;
+
+}
+.cont .farm{
+    padding-top: 10px;
+    width: 100%;
+    height: 100%;
+    display: grid;
+    padding-top: 20px;
+    grid-template-columns: repeat(auto-fill,minmax(550px,1fr));
+    overflow-y: auto;
+    gap: 40px;
+}
+.sump{
+    position: relative;
+    justify-self: center;
+    width: 500px;
+    height:300px;
+    border-radius: 20px;
+    background-color: white;
+    border: none;
+    font-size: 1.2rem;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.181);
+    
+}
+.sump .gridcont{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas: 'n n' 's s' 'd d' 'p p';
+    width: 97.5%;
+    height: 100%;
+    margin: 0 auto;
+    padding: 10px;
+    
+}
+.sump .shrimp{
+    transform: translate(20%,-50%);
+    
+}
+
+
+.sump .name{
+    font-size: 2rem;
+    margin-left: 5px;
+    font-weight: 700;
+    grid-area: n;
+    justify-self: start;
+
+}
+.sump .pH{
+    grid-area: p;
+    justify-self: start;
+    display: flex;
+    gap: 10px;
+    font-size: 1.2rem;
+
+}
+.sump .del{
+    grid-column: 2;
+}
+.sump .trend{
+    grid-area: d;
+    justify-self: start;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    font-size: 1.5rem;
+}
+.sump #trend{
+    font-size: 1.6rem;
+}
+.sump .size{
+    grid-area: s;
+    justify-self: start;
+    display: flex;
+    gap: 10px;
+    font-size: 1.5rem;
+}
+.sump .alert{
+    position: absolute;
+    top: -12px;
+    right: -12px;
+    width:  40px;
+    height: 40px;
+    border-radius: 25px;
+    background-color: rgb(246, 56, 56);
+}
+.sump svg{
+    width: 80px;
+    height: 80px;
+    top: 21%;
+    right: 15%;
+    transform-origin: left;
+    transform: rotate(18deg) scale(1.3);
+    position: absolute;
+}
+.adds{
+    width: 6.5rem;
+    position: absolute;
+    left: 9rem;
+    height: 3rem;
+    font-size: 1.2rem;
+    background-color: #5f5cf5;
+    border: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    border-radius: 2rem;
+    cursor: pointer;
+}
+.submit{
+    font-size: 1.5rem;
+    width: 96%;
+    height: 3rem;
+    margin: 1rem auto;
+    color: white;
+    border-radius: 10px;
+    background-color: #5f5cf5;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 500;
+    border: none;
+}
+
+.adds:hover{
+    filter: brightness(70%);
+}
+.sump:hover{
+    cursor: pointer;
+}
+.sump .del:hover{
+    filter: brightness(70%);
+}
+.sump .see:hover{
+    filter: brightness(70%);
+}
+
+.inpbox{
+    width: max-content;
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: 1fr 5fr 1fr;
+}
+.addsump .inpbox{
+    width: 100%;
+}
+.addsump .name{
+    display: grid;
+    width: 100%;
+    grid-template-columns: 1fr 5fr 1fr;
+    
+}
+.name input{
+    width: 100%;
+}
+.inpbox input{
+    background-color: white;
+    border: 0.1rem solid rgb(203, 203, 203);
+    font-size: 1rem;
+    outline: none;
+    font-weight: 600;
+    padding: 2px;
+    border-radius: 4px;
+}
+.form{
+    width: 100%;
+}
+.addsump .form{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    row-gap: 20px;
+}
+.select{
+    width: 100%;
+}
+.select .inp{
+    width: 100%;
+    align-items: center;
+}
+.select input{
+    width: 100%;
+    height: 100%;
+    outline: none;
+    border: none;
+    border-radius: 4px;
+    background-color: #5f5cf5;
+    padding: 2px 2rem;
+    border-radius: 1.4rem;
+    font-size: 1.4rem;
+    font-weight: 600;
+    text-align: center;
+    color: white;
+    caret-color: white;
+}
+.inpbox input:focus{
+    background-color: rgb(247, 246, 246);
+}
+.select .inp div{
+    width: 65%;
+    min-width: 12rem;
+    height: 2.5rem;
+}
+.inpl{
+    font-size: 1.3rem;
+}
+.popup .cont{
+    margin: 0;
+}
+.yesbt{
+    background-color:#5f5cf5;
+    border: none;
+    cursor: pointer;
+    border-radius: 10px;
+    color: white;
+    font-weight: 500;
+    font-size: 1.4rem;
+}
+.nobt{
+    background-color:#c54b4b;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 10px;
+    font-weight: 500;
+    font-size: 1.4rem;
+}
+.addfarm{
+    width: 6rem;
+    position: absolute;
+    left: 2rem;
+    height: 3rem;
+    font-size: 1.2rem;
+    background-color: #5f5cf5;
+    border: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    border-radius: 2rem;
+    cursor: pointer;
+}
+.addfarm:hover{
+    filter: brightness(80%);
+}
+
+.filter{
+    width: 8rem;
+    position: absolute;
+    right: 2rem;
+    padding: 2px;
+    height: 3rem;
+    font-size: 1.2rem;
+    background-color: #5f5cf5;
+    border: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    border-radius: 2rem;
+    display: grid;
+    justify-content: center;
+    align-content: center;
+    grid-template-columns: 1fr 3fr;
+    cursor: pointer;
+}
+.filter:hover{
+    filter: brightness(80%);
+}
+.filter svg {
+    height: 85%;
+}
+.theorder{
+    height: max-content;
+    max-height: 50vh;
+    overflow: auto;
+    margin: 0 auto;
+    margin-bottom: 1rem;
+    width: 90%;
+}
+.theorder .catbox{
+    width: 100%;
+    height: max-content;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+.cat{
+    width: max-content;
+    min-width: 5rem;
+    background-color: #504ef1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 2.5rem;
+    border-radius: 20px;
+    cursor: pointer;
+    color: white;
+    font-weight: 600;
+    text-align: center;
+    padding: 3px 10px;
+
+}
+.contpo{
+    width: 80%;
+    max-width: 600px;
+    top: 50%;
+    left: 50%;
+    height: max-content;
+    border-radius: 10px;
+    background-color: white;
+    transform: translate(-50%,-50%);
+    position: absolute;
+    padding: 1rem;
+}
+.rebtn{
+    width: 95%;
+    color: white;
+    background-color: #c54b4b;
+    height: 3rem;
+    border: none;
+    border-radius: 20px;
+    font-size: 20pt;
+    font-weight: 600;
+    cursor: pointer;
+    margin: 0 auto;
+    text-align: center;
+    padding: 3px;
+}
+.rebtn:hover{
+    filter: brightness(80%);
+}
+.filn{
+    width: 6rem;
+    height: 60%;
+}

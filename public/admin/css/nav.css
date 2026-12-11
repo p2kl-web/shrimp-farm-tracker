@@ -1,0 +1,96 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Noto Sans Thai", sans-serif;
+}
+body{
+  min-height: 100vh;
+}
+nav{
+    font-size: 0.8rem;
+    background-color: #7c7af5;
+    color: white;
+}
+nav .navcont{
+    display: flex;
+    justify-content: space-between;
+    width: 95vw;
+    height: 4rem;
+    margin: 0 auto;
+    align-items: center;
+}
+nav ul{
+    display: flex;
+    gap: 1.5rem;
+    list-style: none;
+    align-items: center;
+
+}
+
+
+nav a{
+    font-size: 1.25rem;
+    color: white;
+    display: flex;
+    gap: 1rem;
+    width: max-content;
+    text-decoration: none;
+    flex-wrap: nowrap;
+    align-items: center;
+}
+nav a div{
+    display: inline;
+    white-space: nowrap;
+}
+
+body{
+    background-color: rgb(234, 238, 241);
+    position: relative;
+}
+::-webkit-scrollbar {
+    width:0;
+  }
+  
+/* Track */
+::-webkit-scrollbar-track {
+  border-radius: 10px;
+}
+ 
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: rgba(166, 166, 166, 0.351); 
+  border-radius: 10px;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(166, 166, 166); 
+}
+.popup{
+  top:0;
+  left: 0;
+  width: 100%;
+  position: absolute;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.357);
+  backdrop-filter: blur(2px);
+}
+.popup .cont{
+  width: 80%;
+  max-width: 600px;
+  top: 50%;
+  left: 50%;
+  height: max-content;
+  border-radius: 10px;
+  background-color: white;
+  transform: translate(-50%,-50%);
+  position: absolute;
+  padding: 1rem;
+}
+.popup .header{
+  width: 80%;
+}
+button:hover{
+  filter: brightness(70%);
+}

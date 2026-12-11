@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@100..900&display=swap" rel="stylesheet">
+    <title>ผู้ดูแลบ่อ</title>
+</head>
+<body>
+    <nav class="nav">
+        <div class="navcont">
+            <div style="display: flex; gap: 1.7rem;">
+                <div class="logo">
+                    <h1>บันทึกการเลี้ยงกุ้ง
+                         <br>รายสัปดาห์</h1>
+                </div>
+                
+            </div>
+            <ul>
+                <li><a href="#" onclick="fetch('/api/logout',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({who:'user'})}).then(()=>window.location='login.html');return false;">
+                    <svg style="width:1.8rem;height:1.8rem;transform: translate(40%,0);" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path d="M17.2929 14.2929C16.9024 14.6834 16.9024 15.3166 17.2929 15.7071C17.6834 16.0976 18.3166 16.0976 18.7071 15.7071L21.6201 12.7941C21.6351 12.7791 21.6497 12.7637 21.6637 12.748C21.87 12.5648 22 12.2976 22 12C22 11.7024 21.87 11.4352 21.6637 11.252C21.6497 11.2363 21.6351 11.2209 21.6201 11.2059L18.7071 8.29289C18.3166 7.90237 17.6834 7.90237 17.2929 8.29289C16.9024 8.68342 16.9024 9.31658 17.2929 9.70711L18.5858 11H13C12.4477 11 12 11.4477 12 12C12 12.5523 12.4477 13 13 13H18.5858L17.2929 14.2929Z" fill="#ffffff"></path> <path d="M5 2C3.34315 2 2 3.34315 2 5V19C2 20.6569 3.34315 22 5 22H14.5C15.8807 22 17 20.8807 17 19.5V16.7326C16.8519 16.647 16.7125 16.5409 16.5858 16.4142C15.9314 15.7598 15.8253 14.7649 16.2674 14H13C11.8954 14 11 13.1046 11 12C11 10.8954 11.8954 10 13 10H16.2674C15.8253 9.23514 15.9314 8.24015 16.5858 7.58579C16.7125 7.4591 16.8519 7.35296 17 7.26738V4.5C17 3.11929 15.8807 2 14.5 2H5Z" fill="#ffffff"></path> </g></svg>
+                    <div>ออกจากระบบ</div> 
+                </a></li>
+                
+            </ul>
+        </div>
+    </nav>
+    <div class="head">
+        <div class="outerimg">
+            <div class="outer">
+                <img src="admin/img/person-svgrepo-com.png" style="width: 70%;height: 70%; position: absolute;object-fit: cover;top: 50%;left: 50%;transform: translate(-50%,-55%);">
+            </div>
+        </div>
+        <div class="namebox">
+            <h1 class="name">...</h1>
+            <div class="pos">ผู้ดูแลบ่อ ... ฟาร์ม ...</div>
+        </div>
+    </div>
+    <div class="cont-btnbox">
+        <button class="weeklyadd">บันทึกรายสัปดาห์<!--add information--></button>
+        <button class="foodadd">บันทึกอาหารต่อวัน<!--add food/day--></button>
+    </div>
+    <div class="cont">
+        <div class="header"><div>ข้อมูลทั้งหมด<!--all innformation ... list--></div></div>
+        
+        <div class="tablebox">
+            <div class="table">
+                <table class="food">
+                    <tr class="dheader data">
+                        <td>วันที่<!--date--></td>
+                        <td>อาหาร (กก.)<!--food (kg.)--></td>
+                    </tr>
+                   
+                     
+                </table>
+            </div>
+            <div class="table">
+                <table class="weekly">
+                    
+                    
+                    
+                </table>
+            </div>
+            
+        </div>
+    </div>
+    
+    <div class="footer"></div>
+    <button class="btn foody" style="position: fixed; right: 10px; bottom: 10px;padding: 4px;color: white;background-color: #7c7af5;font-size: 13pt;border: none;border-radius: 10px;">
+        ดูอาหารที่ควรให้<!--see Food required-->
+    </button>
+    
+    <div class="popup loading" style="display: none;z-index: 1;justify-content: center;align-items: center;">
+        <div class="loader">
+            <svg class="loadlogo" style="width: 70%;z-index:1;" height="80%" width="80%" version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-73.7 -73.7 482.40 482.40" xml:space="preserve" fill="#000000" transform="matrix(-1, 0, 0, 1, 0, 0)rotate(0)" stroke="#000000"><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g style="z-index: 1;" id="SVGRepo_iconCarrier"> <g id="XMLID_1147_"> <g id="XMLID_1148_"> <path id="XMLID_1149_" style="fill:#FF5023;" d="M220,175.251H80c-44.112,0-80-35.888-80-80s35.888-80,80-80h115v30H80 c-27.57,0-50,22.43-50,50s22.43,50,50,50h140V175.251z"></path> </g> <path id="XMLID_1150_" style="fill:#BD3C1A;" d="M202.5,258.72c-1.211-0.818-2.519-1.531-3.939-2.085l-37.268-14.528 c-10.291-4.011-21.887,1.079-25.898,11.371c-4.012,10.292,1.078,21.886,11.37,25.897l2.228,0.868l-2.228,0.868 c-10.292,4.012-15.382,15.605-11.37,25.897c4.012,10.292,15.607,15.382,25.898,11.371l37.268-14.528 c1.42-0.554,2.728-1.267,3.939-2.085V258.72z"></path> <g id="XMLID_1151_"> <path id="XMLID_1152_" style="fill:#FF5023;" d="M225,85.251h-70v90h60c22.092,0,40,17.908,40,40s-17.908,40-40,40h-20v50h30 c60.751,0,110-49.249,110-110S285.751,85.251,225,85.251z"></path> </g> <g id="XMLID_1153_"> <path id="XMLID_1154_" style="fill:#BD3C1A;" d="M245,125.251c0-27.614-22.386-50-50-50H65c0,55.229,44.773,100,100,100h30 C222.614,175.251,245,152.866,245,125.251z"></path> </g> <g id="XMLID_1155_"> <circle id="XMLID_1156_" cx="130" cy="110.251" r="15"></circle> </g> <g id="XMLID_1157_"> <path id="XMLID_1158_" style="fill:#FF5023;" d="M219.953,235.251h-25c0-24.814,20.187-45,45-45h16.25v25h-16.25 C228.925,215.251,219.953,224.223,219.953,235.251z"></path> </g> </g> </g></svg>
+            <svg class="loadlogo" style="width: 85%;" height="80%" width="80%" version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-73.7 -73.7 482.40 482.40" xml:space="preserve" fill="#000000" transform="matrix(-1, 0, 0, 1, 0, 0)rotate(0)" stroke="#000000"><g id="SVGRepo_bgCarrier" stroke-width="0"><path transform="translate(-73.7, -73.7), scale(15.075)" d="M16,30.762284893010346C18.06127106889298,30.330503963763093,18.90207534778753,27.689587109804492,20.781055077942334,26.738425523119968C22.542282649245138,25.846871460908297,25.082729418013525,26.82898616987746,26.494894998693503,25.449645901304805C27.884071285900067,24.092760547841078,27.20768934896545,21.683163374419365,27.837322057369565,19.846179087091603C28.477858629473477,17.977382242982188,30.598020230985448,16.44666987813157,30.247041137053387,14.502575636491372C29.887742122264342,12.512396854465138,27.203674684946854,11.862714392913176,26.09112456817907,10.173886514135772C25.05636680882198,8.603145811810863,25.494576504315507,6.131539621676429,23.98937492094746,5.003568802942111C22.489315235915342,3.879451229739764,20.189418190737445,5.161770582210295,18.45474699100401,4.45132339497091C16.248996668229033,3.547942331857241,15.002846490016505,-0.15465359441325,12.67792882151123,0.37088390785114456C10.335210591984126,0.9004451493236166,10.778660481090654,4.801699759579403,9.13928939950453,6.557041967893104C7.87383694016646,7.912014090703359,5.3601045076521245,7.718611645119491,4.3585379322462074,9.278798741421522C3.3629161264663936,10.829725392048859,4.0928699725564455,12.895372067490664,3.894160238096898,14.727624969576347C3.6948341384190493,16.565561221614903,2.6569442393103317,18.392362160905463,3.177789141284695,20.166188857248045C3.6987037942944174,21.940253102711587,5.562686805909544,22.913682085917884,6.720985191098853,24.35486246103413C7.941931043369279,25.873990195192313,8.631666103511822,27.840012804825964,10.2354228572364,28.947452248654713C11.911422268797892,30.104777293045903,14.006510561066813,31.17986739119649,16,30.762284893010346" fill="#ffffff" strokewidth="0"></path></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g></svg>
+        </div>
+        <h1 style="color: white;transform: translateY(120px);">กำลังโหลด...</h1>
+        
+    </div>
+    <script src="js/index.js" type="module"></script>
+    
+</body>
+</html>

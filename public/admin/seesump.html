@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>บ่อ</title>
+    <link rel="stylesheet" href="css/seesump.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@100..900&display=swap" rel="stylesheet">
+    <style media="print">
+        .float, .srcbox, .loading { display: none !important; }
+        .table { overflow: visible !important; height: auto !important; max-height: none !important; }
+        body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <h1></h1>
+    </div>
+    <div class="bottomnav">
+        <h1></h1>
+    </div>
+    <div class="cont">
+        <div class="header">
+            
+        </div>
+        <div class="head">
+            <div class="srcbox">
+                <div class="name" >ค้นหา</div>
+                <div class="name">:</div>
+                <input type="text" class="src" placeholder="พิมพ์เพื่อค้นหา">
+            </div>
+            <div class="inner">
+                <div class="sum">รายการทั้งหมด ... รายการ</div>
+                
+            </div>
+        </div>
+        <div class="table">
+            <table class="weekly">
+                <tr class="dheader data">
+                    <td>ลำดับ</td>
+                    <td>pH</td>
+                    <td>อายุ<br>(วัน)</td>
+                    <td>จำนวนสุ่ม<br>(ตัว)</td>
+                    <td>น้ำหนักสุ่ม<br>(กก.)</td>
+                    <td>ไซส์<br>(ตัว/กก.)</td>
+                    <td>น้ำหนักกุ้ง<br>(กรัม/ตัว)</td>
+                    <td>ADG<br>(สะสม)</td>
+                    <td>ADG<br>(ช่วง)</td>
+                    <td>อาหาร/วัน<br>(กก.)</td>
+                    <td>อาหารสะสม<br>(กก.)</td>
+                    <td>กุ้งในบ่อ<br>(ตัว)</td>
+                    <td>น้ำหนักกุ้งในบ่อ<br>(กก.)</td>
+                    <td>อาหาร/วัน<br>(ที่ควรให้)</td>
+                    <td>น้ำหนักกุ้ง<br>รายสัปดาห์</td>
+                    <td>อาหาร/<br>สัปดาห์</td>
+                    <td>% feed</td>
+                    <td>FCR</td>
+                    <td>% รอด</td>
+                    <td>%SD<br>(บางส่วน)</td>
+                    <td>น้ำหนัก<br>(บางส่วน)</td>
+                    <td>FCR<br>(บางส่วน)</td>
+                    <td style="border: none;">ตัว/1600 ตร.ม.<br>(บางส่วน)</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+   
+    <div class="footer"></div>
+    <div class="float">
+        <button class="seeu btn">
+            <svg style="border-radius: 100px; border:2px solid white;" height="200px" width="200px" version="1.1" id="_x32_" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-158.72 -158.72 829.44 829.44" xml:space="preserve" fill="#ffffff"><g id="SVGRepo_bgCarrier" stroke-width="0" transform="translate(0,0), scale(1)"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round" stroke="#CCCCCC" stroke-width="1.024"></g><g id="SVGRepo_iconCarrier"> <style type="text/css"> .st0{fill:#ffffff;} </style> <g> <path class="st0" d="M458.159,404.216c-18.93-33.65-49.934-71.764-100.409-93.431c-28.868,20.196-63.938,32.087-101.745,32.087 c-37.828,0-72.898-11.89-101.767-32.087c-50.474,21.667-81.479,59.782-100.398,93.431C28.731,448.848,48.417,512,91.842,512 c43.426,0,164.164,0,164.164,0s120.726,0,164.153,0C463.583,512,483.269,448.848,458.159,404.216z"></path> <path class="st0" d="M256.005,300.641c74.144,0,134.231-60.108,134.231-134.242v-32.158C390.236,60.108,330.149,0,256.005,0 c-74.155,0-134.252,60.108-134.252,134.242V166.4C121.753,240.533,181.851,300.641,256.005,300.641z"></path> </g> </g></svg>
+            <div>ผู้ดูแลบ่อ</div>
+        </button>
+        <button class="export btn">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path fill-rule="evenodd" clip-rule="evenodd" d="M8.84467 7.90533C9.13756 8.19822 9.61244 8.19822 9.90533 7.90533L11.625 6.18566L11.625 14.375C11.625 14.7892 11.9608 15.125 12.375 15.125C12.7892 15.125 13.125 14.7892 13.125 14.375V6.18566L14.8447 7.90533C15.1376 8.19822 15.6124 8.19822 15.9053 7.90533C16.1982 7.61244 16.1982 7.13756 15.9053 6.84467L12.9053 3.84467C12.6124 3.55178 12.1376 3.55178 11.8447 3.84467L8.84467 6.84467C8.55178 7.13756 8.55178 7.61244 8.84467 7.90533Z" fill="#ffffff"></path> <path d="M12.375 20.375C16.7933 20.375 20.375 16.7933 20.375 12.375L16.625 12.375C15.6822 12.375 15.2108 12.375 14.9179 12.6679C14.625 12.9608 14.625 13.4322 14.625 14.375C14.625 15.6176 13.6176 16.625 12.375 16.625C11.1324 16.625 10.125 15.6176 10.125 14.375C10.125 13.4322 10.125 12.9608 9.83211 12.6679C9.53921 12.375 9.06781 12.375 8.125 12.375H4.375C4.375 16.7933 7.95672 20.375 12.375 20.375Z" fill="#ffffff"></path> </g></svg>
+            <div>ดาวน์โหลด Excel</div>
+        </button>
+        <button class="print">
+            <svg style="width: 2rem; transform:scale(1.4);" fill="#000000" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"><path d="M691.2 410V256H333v154h-77v256h76.8v102h358.4V666H768V410h-76.8zM640 717H384V589h256v128zM384 410V307h256v103H384zm307.2 102c-14.1 0-25.6-11.5-25.6-25.6 0-14.1 11.5-25.6 25.6-25.6 14.1 0 25.6 11.5 25.6 25.6 0 14.1-11.5 25.6-25.6 25.6z"></path></g></svg>
+            <div>พิมพ์</div>
+        </button>
+        <button class="send btn">
+            <svg style="width: 1.5rem; transform:scale(1.4);"  viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path d="M21.0039 12C21.0039 16.9706 16.9745 21 12.0039 21H3.00463C3.00463 21 4.56382 17.2561 3.93982 16.0008C3.34076 14.7956 3.00391 13.4372 3.00391 12C3.00391 7.02944 7.03334 3 12.0039 3M20.1213 3.87868C21.2929 5.05025 21.2929 6.94975 20.1213 8.12132C18.9497 9.29289 17.0503 9.29289 15.8787 8.12132C14.7071 6.94975 14.7071 5.05025 15.8787 3.87868C17.0503 2.70711 18.9497 2.70711 20.1213 3.87868Z" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path> </g></svg>
+        </button>
+    </div>
+    <div class="loading" style="display: none;z-index: 1;top:0px;
+    left: 0px;
+    width: 100vw;
+
+    position: fixed;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.357);
+    backdrop-filter: blur(2px);
+    display: flex;
+    justify-content: center;
+    align-items: center;">
+        <div class="loader">
+            <svg class="loadlogo" style="width: 70%;z-index:1;" height="80%" width="80%" version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-73.7 -73.7 482.40 482.40" xml:space="preserve" fill="#000000" transform="matrix(-1, 0, 0, 1, 0, 0)rotate(0)" stroke="#000000"><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g style="z-index: 1;" id="SVGRepo_iconCarrier"> <g id="XMLID_1147_"> <g id="XMLID_1148_"> <path id="XMLID_1149_" style="fill:#FF5023;" d="M220,175.251H80c-44.112,0-80-35.888-80-80s35.888-80,80-80h115v30H80 c-27.57,0-50,22.43-50,50s22.43,50,50,50h140V175.251z"></path> </g> <path id="XMLID_1150_" style="fill:#BD3C1A;" d="M202.5,258.72c-1.211-0.818-2.519-1.531-3.939-2.085l-37.268-14.528 c-10.291-4.011-21.887,1.079-25.898,11.371c-4.012,10.292,1.078,21.886,11.37,25.897l2.228,0.868l-2.228,0.868 c-10.292,4.012-15.382,15.605-11.37,25.897c4.012,10.292,15.607,15.382,25.898,11.371l37.268-14.528 c1.42-0.554,2.728-1.267,3.939-2.085V258.72z"></path> <g id="XMLID_1151_"> <path id="XMLID_1152_" style="fill:#FF5023;" d="M225,85.251h-70v90h60c22.092,0,40,17.908,40,40s-17.908,40-40,40h-20v50h30 c60.751,0,110-49.249,110-110S285.751,85.251,225,85.251z"></path> </g> <g id="XMLID_1153_"> <path id="XMLID_1154_" style="fill:#BD3C1A;" d="M245,125.251c0-27.614-22.386-50-50-50H65c0,55.229,44.773,100,100,100h30 C222.614,175.251,245,152.866,245,125.251z"></path> </g> <g id="XMLID_1155_"> <circle id="XMLID_1156_" cx="130" cy="110.251" r="15"></circle> </g> <g id="XMLID_1157_"> <path id="XMLID_1158_" style="fill:#FF5023;" d="M219.953,235.251h-25c0-24.814,20.187-45,45-45h16.25v25h-16.25 C228.925,215.251,219.953,224.223,219.953,235.251z"></path> </g> </g> </g></svg>
+            <svg class="loadlogo" style="width: 85%;" height="80%" width="80%" version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-73.7 -73.7 482.40 482.40" xml:space="preserve" fill="#000000" transform="matrix(-1, 0, 0, 1, 0, 0)rotate(0)" stroke="#000000"><g id="SVGRepo_bgCarrier" stroke-width="0"><path transform="translate(-73.7, -73.7), scale(15.075)" d="M16,30.762284893010346C18.06127106889298,30.330503963763093,18.90207534778753,27.689587109804492,20.781055077942334,26.738425523119968C22.542282649245138,25.846871460908297,25.082729418013525,26.82898616987746,26.494894998693503,25.449645901304805C27.884071285900067,24.092760547841078,27.20768934896545,21.683163374419365,27.837322057369565,19.846179087091603C28.477858629473477,17.977382242982188,30.598020230985448,16.44666987813157,30.247041137053387,14.502575636491372C29.887742122264342,12.512396854465138,27.203674684946854,11.862714392913176,26.09112456817907,10.173886514135772C25.05636680882198,8.603145811810863,25.494576504315507,6.131539621676429,23.98937492094746,5.003568802942111C22.489315235915342,3.879451229739764,20.189418190737445,5.161770582210295,18.45474699100401,4.45132339497091C16.248996668229033,3.547942331857241,15.002846490016505,-0.15465359441325,12.67792882151123,0.37088390785114456C10.335210591984126,0.9004451493236166,10.778660481090654,4.801699759579403,9.13928939950453,6.557041967893104C7.87383694016646,7.912014090703359,5.3601045076521245,7.718611645119491,4.3585379322462074,9.278798741421522C3.3629161264663936,10.829725392048859,4.0928699725564455,12.895372067490664,3.894160238096898,14.727624969576347C3.6948341384190493,16.565561221614903,2.6569442393103317,18.392362160905463,3.177789141284695,20.166188857248045C3.6987037942944174,21.940253102711587,5.562686805909544,22.913682085917884,6.720985191098853,24.35486246103413C7.941931043369279,25.873990195192313,8.631666103511822,27.840012804825964,10.2354228572364,28.947452248654713C11.911422268797892,30.104777293045903,14.006510561066813,31.17986739119649,16,30.762284893010346" fill="#ffffff" strokewidth="0"></path></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g></svg>
+        </div>
+        <h1 style="color: white;transform: translateY(120px);">กำลังโหลด...</h1>
+        
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+    <script src="js/seesump.js" type="module"></script>
+</body>
+</html>
