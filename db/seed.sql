@@ -1,9 +1,9 @@
 -- ข้อมูลตั้งต้นสำหรับทดลองระบบ (ไม่ต้องรันถ้าย้ายข้อมูลจาก Firestore ด้วย scripts/migrate-from-firestore.js)
 USE kung;
 
--- ผู้ดูแลระบบ: admin / admin1234  (เปลี่ยนรหัสผ่านหลังติดตั้ง)
+-- ผู้ดูแลระบบ: admin / demo1234  (เปลี่ยนรหัสผ่านหลังติดตั้ง)
 INSERT IGNORE INTO admin (id, username, password_hash, name) VALUES
-  ('admin-1', 'admin', '$2b$10$BS.HPRvwywODLmAlk/NYc.FY.tO05HC.GbA0Rc6FMYHS2qvwoNQZC', 'ผู้ดูแลระบบ');
+  ('admin-1', 'admin', '$2b$10$PgIg8ckoBvmJSDUfGKNtvOAI1.Kyw2hALop2Ir4./myxUnHXg5Hg.', 'ผู้ดูแลระบบ');
 
 INSERT IGNORE INTO farm  (id, name)  VALUES ('farm-1', 'ฟาร์ม 1');
 INSERT IGNORE INTO farmp (id, name)  VALUES ('farmp-1', 'ฟาร์มเพาะ 1');
